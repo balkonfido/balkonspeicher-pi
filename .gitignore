@@ -1,0 +1,21 @@
+# --- nie hochladen: persönliche Daten und Zugangsdaten ---
+src/config.py
+src/api/authcache/
+src/data/
+reports/
+assets/*
+!assets/README.md
+*.db
+*.db-*
+*.7z
+*.csv.gz
+*.env
+!config/*.env.example
+log*.txt
+*.log
+# --- Python / Editor ---
+.venv/
+__pycache__/
+*.pyc
+*.code-workspace
+.vscode/
