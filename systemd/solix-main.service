@@ -1,0 +1,16 @@
+[Unit]
+Description=Solix Main (runs src.main from venv)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=solix_pi
+WorkingDirectory=/home/solix_pi/projects/solix_monitor
+ExecStart=/home/solix_pi/projects/solix_monitor/.venv/bin/python -m src.main
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

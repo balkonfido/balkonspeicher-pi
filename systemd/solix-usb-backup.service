@@ -1,0 +1,8 @@
+[Unit]
+Description=USB-Backup der SD-Karte (rpi-clone) mit Telegram-Meldung
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/solix-usb-backup sda
+TimeoutStartSec=4h
+Nice=10

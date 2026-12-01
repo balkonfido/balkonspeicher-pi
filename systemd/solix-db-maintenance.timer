@@ -1,0 +1,9 @@
+[Unit]
+Description=Solix: Datenbank-Wartung am 2. des Monats 04:23
+
+[Timer]
+OnCalendar=*-*-02 04:23:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

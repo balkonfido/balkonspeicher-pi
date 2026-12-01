@@ -1,0 +1,9 @@
+[Unit]
+Description=Solix: Monatsbericht am 1. des Monats 07:43
+ 
+[Timer]
+OnCalendar=*-*-01 07:43:00
+Persistent=true
+ 
+[Install]
+WantedBy=timers.target

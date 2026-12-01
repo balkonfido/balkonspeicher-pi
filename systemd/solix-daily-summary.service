@@ -1,0 +1,10 @@
+[Unit]
+Description=Solix Tagesbilanz per Telegram
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/telegram/notify.env
+WorkingDirectory=/home/solix_pi/projects/solix_monitor
+ExecStart=/home/solix_pi/projects/solix_monitor/.venv/bin/python /home/solix_pi/projects/solix_monitor/tools/daily_summary.py

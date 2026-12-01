@@ -1,0 +1,9 @@
+# Python-Pakete (venv für solix-main, Anker-Sync, Wächter, Tagesbilanz)
+aiohttp
+aiofiles
+cryptography
+paho-mqtt
+python-telegram-bot
+# System-Python (Berichte, E-Paper): sudo apt install python3-openpyxl python3-pil python3-rpi.gpio
+openpyxl
+Pillow

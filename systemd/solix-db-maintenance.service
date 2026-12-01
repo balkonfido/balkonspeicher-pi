@@ -1,0 +1,9 @@
+[Unit]
+Description=Solix: Datenbank ausduennen und verdichten
+
+[Service]
+Type=oneshot
+User=solix_pi
+WorkingDirectory=/home/solix_pi/projects/solix_monitor
+ExecStart=/usr/bin/python3 /home/solix_pi/projects/solix_monitor/tools/db_maintenance.py
+TimeoutStartSec=30min

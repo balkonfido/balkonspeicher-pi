@@ -1,0 +1,11 @@
+[Unit]
+Description=Solix: Anker-Tageswerte in die DB holen
+After=network-online.target
+Wants=network-online.target
+ 
+[Service]
+Type=oneshot
+User=solix_pi
+WorkingDirectory=/home/solix_pi/projects/solix_monitor
+ExecStart=/home/solix_pi/projects/solix_monitor/.venv/bin/python /home/solix_pi/projects/solix_monitor/tools/anker_energy_sync.py
+TimeoutStartSec=30min

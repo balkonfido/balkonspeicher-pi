@@ -1,0 +1,13 @@
+[Unit]
+Description=Solix: telemetry.db verschluesselt in die GMX Cloud sichern
+After=network-online.target solix-anker-sync.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=solix_pi
+EnvironmentFile=/etc/solix/cloud.env
+WorkingDirectory=/home/solix_pi/projects/solix_monitor
+ExecStart=/usr/bin/python3 /home/solix_pi/projects/solix_monitor/tools/cloud_backup.py
+TimeoutStartSec=30min
+Nice=10

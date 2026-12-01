@@ -1,0 +1,12 @@
+[Unit]
+Description=Solix: Jahresbericht per E-Mail
+After=network-online.target solix-monthly-report.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=solix_pi
+EnvironmentFile=-/etc/telegram/notify.env
+WorkingDirectory=/home/solix_pi/projects/solix_monitor
+ExecStart=/usr/bin/python3 /home/solix_pi/projects/solix_monitor/tools/yearly_report.py
+TimeoutStartSec=15min

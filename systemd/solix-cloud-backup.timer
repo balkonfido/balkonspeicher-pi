@@ -1,0 +1,9 @@
+[Unit]
+Description=Solix: Cloud-Backup taeglich 03:47
+
+[Timer]
+OnCalendar=*-*-* 03:47:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,18 @@
+[Unit]
+Description=Solix ePaper 2.7 V2 – Daemon (24h Mitternacht→Mitternacht, Ende am letzten Messwert, KEY1 Update)
+After=network-online.target
+
+[Service]
+Type=simple
+User=solix_pi
+WorkingDirectory=/home/solix_pi/projects/solix_monitor/tools
+# Falls nötig: Waveshare-Pfad bereitstellen (ansonsten auskommentiert lassen)
+# Environment=PYTHONPATH=/home/solix_pi/e-Paper/RaspberryPi_JetsonNano/python/lib
+ExecStart=/usr/bin/python3 /home/solix_pi/projects/solix_monitor/tools/show_epaper_soc_sqlite_2in7_V2.py --source db --daemon --interval-min 60
+Restart=always
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target

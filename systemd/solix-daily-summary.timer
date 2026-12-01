@@ -1,0 +1,9 @@
+[Unit]
+Description=Solix Tagesbilanz taeglich um 21:30
+
+[Timer]
+OnCalendar=*-*-* 21:30:00
+Persistent=false
+
+[Install]
+WantedBy=timers.target

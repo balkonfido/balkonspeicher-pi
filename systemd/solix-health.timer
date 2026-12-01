@@ -1,0 +1,9 @@
+[Unit]
+Description=Solix-Waechter alle 15 Minuten
+
+[Timer]
+OnCalendar=*:02/15
+Persistent=false
+
+[Install]
+WantedBy=timers.target
