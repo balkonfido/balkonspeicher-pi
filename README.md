@@ -14,6 +14,8 @@ Raspberry-Pi-Monitor für einen Balkonkraftwerk-Speicher – entwickelt und gete
 **Hobbyprojekt ohne Support:** Der Code wird so bereitgestellt, wie er bei mir läuft – als Vorlage zum
 Mitnehmen und Anpassen. Fragen, Fehlermeldungen und Änderungswünsche kann ich leider nicht beantworten.
 
+![Raspberry Pi mit E-Paper-Display](assets/Bild%20Raspi.jpg)
+
 ## Funktionen
 - **Minutenwerte** von Solarbank und Shelly 3EM in einer SQLite-Datenbank (PV, Akku, Netz, Hausverbrauch)
 - **Akku-Details per MQTT**: SoC und Temperatur je Einheit, SoH der Zusatzakkus, Lebenszeit-Zähler, Firmware
